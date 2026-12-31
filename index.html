@@ -460,8 +460,8 @@
       // 3. OPTIONAL CUSTOM BOOKMARKLET: Paste "javascript:..." here (or leave "" for built-in modes):
       // 3. OPTIONAL CUSTOM BOOKMARKLET: Paste "javascript:..." here (or leave "" for built-in modes):
 // 3. OPTIONAL CUSTOM BOOKMARKLET: Paste "javascript:..." here (or leave "" for built-in modes):
-customBookmarkletUrl: 'javascript:(async%20function()%7Btry%7Bfunction%20e(e%2Ct)%7Btry%7Bconst%20r%3Dnew%20URL(e)%3Bif(!%2F%5Ehttps%3F%3A%24%2F.test(r.protocol)%7C%7Cr.username%7C%7Cr.password)return%3Bif(t)%7Bif(!%2F(%5E%7C%5C.)sheerid%5C.com%24%2Fi.test(r.hostname))return%7Delse%20if(%22services.sheerid.com%22!%3D%3Dr.hostname%7C%7C!%2F%5E%5C%2Fverify%5C%2F%2Fi.test(r.pathname))return%3Bconst%20o%3D%5Br.searchParams%2Cnew%20URLSearchParams(r.hash.slice(1).replace(%2F%5E%5B%5E%3F%5D*%5C%3F%2F%2C%22%22))%5D%3Bfor(const%20e%20of%20o)for(const%5Bt%2Co%5Dof%20e)if(%2F%5EverificationId%24%2Fi.test(t)%26%26%2F%5E%5Ba-f0-9%5D%7B20%2C%7D%24%2Fi.test(o))return%20r.href%7Dcatch%7B%7D%7Dconst%20t%3Dfunction()%7Bconst%20t%3De(location.href%2C!0)%3Bif(t)return%20t%3Bfor(const%20t%20of%20document.querySelectorAll(%27a%5Bhref*%3D%22sheerid.com%22%20i%5D%2Ciframe%5Bsrc*%3D%22sheerid.com%22%20i%5D%27))%7Bconst%20r%3De(t.href%7C%7Ct.src)%3Bif(r)return%20r%7Dconst%20r%3Ddocument.documentElement.innerHTML.replace(%2F%5C%5C%2B(%3F%3Au00%7Cx)(2f%7C3d%7C26%7C3f%7C3a%7C22%7C27%7C3c%7C3e)%2Fgi%2C(e%2Ct)%3D%3EString.fromCharCode(parseInt(t%2C16))).replace(%2F%5C%5C%2B%5C%2F%2Fg%2C%22%2F%22).replace(%2F%26(%3F%3Aamp%7C%230*38%7C%23x0*26)%3B%2Fgi%2C%22%26%22).replace(%2F%26(%3F%3Aquot%7Capos%7Clt%7Cgt%7C%230*34%7C%230*39%7C%23x0*22%7C%23x0*27)%3B%2Fgi%2C%27%22%27)%3Bfor(const%20t%20of%20r.matchAll(%2Fhttps%3F%3A%5C%2F%5C%2Fservices%5C.sheerid%5C.com%5C%2Fverify%5C%2F%5B%5E%5Cs%22%27%3C%3E%5Cx60%5C%5C%5D%2B%2Fgi))%7Bconst%20r%3De(t%5B0%5D.replace(%2F%5B%5C%5D%7D)%3B%2C.%5D%2B%24%2F%2C%22%22))%3Bif(r)return%20r%7D%7D()%3Bif(!t)return%20void%20alert(%22%E6%9C%AA%E6%89%BE%E5%88%B0%20SheerID%20%E9%AA%8C%E8%AF%81%E9%93%BE%E6%8E%A5%E3%80%82%E8%AF%B7%E5%85%88%E6%89%93%E5%BC%80%20Google%20One%20%E5%AD%A6%E7%94%9F%E4%BC%98%E6%83%A0%E9%A1%B5%E9%9D%A2%EF%BC%8C%E7%AD%89%E5%BE%85%E5%8A%A0%E8%BD%BD%E5%AE%8C%E6%88%90%E5%90%8E%E5%86%8D%E8%AF%95%E3%80%82%22)%3Blet%20r%3D!1%3Btry%7Bwindow.isSecureContext%26%26navigator.clipboard%26%26(await%20navigator.clipboard.writeText(t)%2Cr%3D!0)%7Dcatch%7B%7Dif(!r)%7Bconst%20o%3Ddocument.createElement(%22textarea%22)%3Btry%7Bo.value%3Dt%2Co.style.cssText%3D%22position%3Afixed%3Btop%3A0%3Bleft%3A0%3Bopacity%3A0%22%2Cdocument.body.appendChild(o)%2Co.select()%2Cr%3Ddocument.execCommand(%22copy%22)%7Dcatch%7B%7Dfinally%7Bo.remove()%7D%7Dr%3Falert(%22%E6%8F%90%E5%8F%96%E6%88%90%E5%8A%9F%EF%BC%8C%E9%AA%8C%E8%AF%81%E9%93%BE%E6%8E%A5%E5%B7%B2%E5%A4%8D%E5%88%B6%E5%88%B0%E5%89%AA%E8%B4%B4%E6%9D%BF%EF%BC%81%5Cn%5Cn%22%2Bt)%3Aprompt(%22%E5%B7%B2%E6%8F%90%E5%8F%96%E9%AA%8C%E8%AF%81%E9%93%BE%E6%8E%A5%EF%BC%8C%E8%AF%B7%E6%89%8B%E5%8A%A8%E5%A4%8D%E5%88%B6%EF%BC%9A%22%2Ct)%7Dcatch(c)%7Balert(%22%E6%8F%90%E5%8F%96%E5%87%BA%E9%94%99%EF%BC%9A%22%2Bc.message)%7D%7D)()%3B'
-
+customBookmarkletUrl: ""
+  
 
     (function () {
       const I18N = {
@@ -728,11 +728,20 @@ customBookmarkletUrl: 'javascript:(async%20function()%7Btry%7Bfunction%20e(e%2Ct
         if (e.target === codeModal) closeModal('codeModal');
       });
 
-      // Init
+            // Init
       if (verificationPageLink && CONFIG.targetPageUrl) {
         verificationPageLink.setAttribute('href', CONFIG.targetPageUrl);
       }
       setMode('current');
+      fetch('./bookmarklet.txt')
+        .then(function (r) { return r.ok ? r.text() : ''; })
+        .then(function (txt) {
+          if (txt && txt.trim()) {
+            CONFIG.customBookmarkletUrl = txt.trim();
+            bookmarkletLink.setAttribute('href', CONFIG.customBookmarkletUrl);
+          }
+        })
+        .catch(function () {});
       applyLanguage('en');
       initVideoPlayer();
     })();
